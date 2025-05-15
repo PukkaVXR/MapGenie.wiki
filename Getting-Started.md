@@ -1,7 +1,8 @@
 # Getting Started
 
 Visit https://pukkavxr.github.io/MapGenie/ to use the tool
-~or~
+
+-or-
 
 ## Requirements
 - Node.js (v18+ recommended)
