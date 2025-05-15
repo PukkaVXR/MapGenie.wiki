@@ -41,7 +41,10 @@ MapGenie is a web-based Risk Map Design Tool for creating, editing, and exportin
 - [Changelog](Changelog)
 
 ## 🖼️ Screenshots
-_Add screenshots here!_
+![image](https://github.com/user-attachments/assets/6f2d339d-1a2c-47db-ac5e-91c7a5b80eed)
+
+![image](https://github.com/user-attachments/assets/283691b4-df02-4df8-b2d4-8b04ef67700f)
+
 
 ## 💡 About
 Created by CQG/Barry.  
